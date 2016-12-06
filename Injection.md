@@ -40,6 +40,8 @@ public class TestModule {
 
 Although, I would recommend the latter because: this allows verification of the variables which can not be done as easily with the first method due to the fact that the constructor is called before fields annotated with @Inject are set meaning that the @Inject fields will not be initialized when the constructor is called. Another reason that I would recommend the latter method is because this allows for easier testing due to the fact that the object can be built without injection.
 
+By default it is also possible to inject other Modules and [AutoRegisters](Custom_Injection).
+
 BukkitGuiceModule
 ---------------------------
 The BukkitGuiceModule adds the default injection of the following:
