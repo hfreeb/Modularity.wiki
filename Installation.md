@@ -6,7 +6,9 @@ Maven
 Currently Modularity does not have a maven repo, making the installation process a little more complicated.
 
 Firstly, in order to install Modularity, you must download the latest verison's jar off of the [releases](https://github.com/Desetude/Modularity/releases) page. After that, you must maven install the jar by executing the following, swapping out [JAR-FILE] and [VERSION] to the jar file's location and the jar's version respectively:
-`mvn install:install-file -Dfile=[JAR-FILE] -DgroupId=com.harryfreeborough -DartifactId=modularity -Dpackaging=jar -Dversion=[VERSION]`
+```bash
+mvn install:install-file -Dfile=[JAR-FILE] -DgroupId=com.harryfreeborough -DartifactId=modularity -Dpackaging=jar -Dversion=[VERSION]
+```
 
 Once this has been done, in your maven project's pom.xml you must add Modularity as a dependency with the following:
 ```xml
