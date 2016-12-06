@@ -39,3 +39,19 @@ public class TestModule {
 ```
 
 Although, I would recommend the latter because: this allows verification of the variables which can not be done as easily with the first method due to the fact that the constructor is called before fields annotated with @Inject are set meaning that the @Inject fields will not be initialized when the constructor is called. Another reason that I would recommend the latter method is because this allows for easier testing due to the fact that the object can be built without injection.
+
+BukkitGuiceModule
+---------------------------
+The BukkitGuiceModule adds the default injection of the following:
+
+ 1. [Plugin](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/plugin/Plugin.html) -> Your plugin instance
+ 2. [Server](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Server.html)
+ 3. [PluginManager](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/plugin/PluginManager.html)
+ 4. File annotated with @DataDir -> Your plugin's data directory
+
+You can add the BukkitGuiceModule by adding it as an injector module to your ModuleLoader:
+```java
+new ModuleLoader()
+        .addInjectorModules(new BukkitGuiceModule(plugin))
+        .load();
+```
