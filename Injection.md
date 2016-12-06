@@ -51,6 +51,8 @@ The BukkitGuiceModule adds the default injection of the following:
  3. [PluginManager](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/plugin/PluginManager.html)
  4. File annotated with @DataDir -> Your plugin's data directory
 
+This injector module also automatically registers your Modules and [AutoRegisters](Custom_Injection) as listeners if they implement Listener.
+
 You can add the BukkitGuiceModule by adding it as an injector module to your ModuleLoader:
 ```java
 new ModuleLoader()
