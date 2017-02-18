@@ -13,12 +13,12 @@ mvn install:install-file -Dfile=[JAR-FILE] -DgroupId=com.harryfreeborough -Darti
 Once this has been done, in your maven project's pom.xml you must add Modularity as a dependency with the following:
 ```xml
 <dependencies>
-        <dependency>
-            <groupId>com.harryfreeborough</groupId>
-            <artifactId>modularity</artifactId>
-            <version>1.0-SNAPSHOT</version>
-        </dependency>
-    </dependencies>
+    <dependency>
+        <groupId>com.harryfreeborough</groupId>
+        <artifactId>modularity</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </dependency>
+</dependencies>
 ```
 
 Finally, you must shade Modularity with your project with the following:
